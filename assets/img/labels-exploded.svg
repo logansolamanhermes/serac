@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img">
+<rect width="1600" height="1100" fill="#F4F6F8"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#FFD100">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW</text>
+<path d="M650 120 L760 120 L800 90 L840 120 L950 120 L1040 190 L990 260 L950 240 L950 420 L650 420 L650 240 L610 260 L560 190 Z" fill="none" stroke="#0F172A" stroke-width="2"/>
+<text x="800" y="470" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="middle" font-weight="400">GARMENT — SERAC SHELL</text>
+<line x1="700" y1="180" x2="420" y2="540" stroke="#0F172A" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="800" y1="420" x2="800" y2="540" stroke="#0F172A" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="920" y1="400" x2="1180" y2="540" stroke="#0F172A" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="64" y="580" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="400">(A) 900-FILL POWER LABEL — 60 × 30 MM</text>
+<rect x="64" y="600" width="440" height="180" fill="#0F172A"/>
+<polygon points="90,657 118,657 118,623" fill="#F4F6F8"/><line x1="118" y1="623" x2="90" y2="657" stroke="#FFD100" stroke-width="3"/>
+<text x="146" y="672" font-family="'Space Grotesk', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="30" letter-spacing="-0.9" font-weight="700" fill="#F4F6F8">SERAC®</text>
+<text x="64" y="740" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#F4F6F8">EXPEDITION.</text>
+<text x="64" y="820" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">BAR-TACK, 6 STITCHES · CENTRED ±1 MM</text>
+<text x="580" y="580" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="400">(B) TAGLESS / TRANSFER</text>
+<rect x="580" y="600" width="440" height="180" fill="#FBFAF6" stroke="#0F172A" stroke-width="1"/>
+<text x="600" y="640" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.8" fill="#0F172A">WASH COLD. DO NOT COMPROMISE THE LOFT.</text>
+<text x="600" y="672" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.8" fill="#0F172A">EXPEDITION AT −50°C.</text>
+<text x="600" y="704" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.8" fill="#0F172A">900-FILL DOWN. 48 BAFFLES.</text>
+<text x="600" y="736" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.8" fill="#0F172A">MADE FOR THE GLACIER, NOT THE LOBBY.</text>
+<text x="580" y="820" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">6 PT MONO · +4% · 30 MM BELOW COLLAR SEAM · 4 LINES MAX.</text>
+<text x="1096" y="580" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="400">(C) HEM TAB — 12 × 12 MM</text>
+<rect x="1096" y="600" width="180" height="180" fill="#FFD100"/>
+<polygon points="1157,726 1215,726 1215,654" fill="#F4F6F8"/><line x1="1215" y1="654" x2="1157" y2="726" stroke="#FFD100" stroke-width="4"/>
+<text x="1096" y="820" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">ACCENT GROUND · 6 MM GROUND PORTAL</text>
+<text x="1096" y="850" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">BOTTOM LEFT HEM · 25 MM FROM SIDE SEAM</text>
+<line x1="64" y1="900" x2="1536" y2="900" stroke="#0F172A" stroke-width="1"/>
+<text x="64" y="940" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">STITCH: 12 PER INCH · FLATLOCK AT SEAMS · BARTACK INDICATED BY HAIRLINES</text>
+<text x="64" y="970" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">QUALITY GATE: LABEL CENTRED ±1 MM · HEM PORTAL STRAIGHT, NOT SKEWED · NO THREAD TAIL</text>
+<text x="64" y="1040" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">CARE: WASH COLD · LINE DRY · NO SOFTENER</text>
+</svg>

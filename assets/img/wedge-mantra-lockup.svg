@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img">
+<rect width="1600" height="420" fill="#F4F6F8"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#FFD100">FIG 02.2 — MANTRA LOCKUP</text>
+<polygon points="270,239 330,239 330,165" fill="#0F172A"/><line x1="330" y1="165" x2="270" y2="239" stroke="#FFD100" stroke-width="4"/>
+<text textLength="330" lengthAdjust="spacingAndGlyphs" x="376" y="242" font-family="'Space Grotesk', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="114" letter-spacing="-3" fill="#0F172A" text-anchor="start" font-weight="700">SERAC</text>
+<text x="720" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" fill="#0F172A">®</text>
+<rect x="770" y="160" width="3" height="82" fill="#FFD100"/>
+<text x="771" y="300" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#FFD100" text-anchor="middle" font-weight="400">2 PT</text>
+<text x="812" y="228" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="44" letter-spacing="6.2" fill="#0F172A">EXPEDITION.</text>
+<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">DIVIDER FULL CAP-HEIGHT · 0.5X OFFSET · TERMINAL FULL STOP MANDATORY</text>
+</svg>

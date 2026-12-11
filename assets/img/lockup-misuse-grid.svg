@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#F4F6F8"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#FFD100">FIG 02.3 — LOCKUP MISUSE · SIX VIOLATIONS</text>
+<rect x="64" y="88" width="480" height="360" fill="#FBFAF6" stroke="#0F172A" stroke-width="1"/>
+<rect x="64" y="88" width="72" height="10" fill="#FFD100"/>
+<g transform="rotate(8 304 238)"><polygon points="247,262 301,262 301,194" fill="#0F172A"/><line x1="301" y1="194" x2="247" y2="262" stroke="#FFD100" stroke-width="3"/><text x="312" y="254" font-family="'Space Grotesk', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="44" letter-spacing="-1.3" font-weight="700" fill="#0F172A">SERAC</text></g>
+<text x="80" y="430" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="400">1 · tilt (8°)</text>
+<rect x="576" y="88" width="480" height="360" fill="#FBFAF6" stroke="#0F172A" stroke-width="1"/>
+<rect x="576" y="88" width="72" height="10" fill="#FFD100"/>
+<g transform="translate(666 218) scale(1.3 1)"><polygon points="33,68 87,68 87,0" fill="#0F172A"/><line x1="87" y1="0" x2="33" y2="68" stroke="#FFD100" stroke-width="3"/><text x="110" y="34" font-family="'Space Grotesk', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="40" letter-spacing="-1.2" font-weight="700" fill="#0F172A">SERAC</text></g>
+<text x="592" y="430" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="400">2 · horizontal stretch</text>
+<rect x="1088" y="88" width="480" height="360" fill="#FBFAF6" stroke="#0F172A" stroke-width="1"/>
+<rect x="1088" y="88" width="72" height="10" fill="#FFD100"/>
+<polygon points="1271,270 1325,270 1325,202" fill="#C9C5B6"/><line x1="1325" y1="202" x2="1271" y2="270" stroke="#FFD100" stroke-width="3"/>
+<polygon points="1271,262 1325,262 1325,194" fill="#0F172A"/><line x1="1325" y1="194" x2="1271" y2="262" stroke="#FFD100" stroke-width="3"/>
+<text x="1336" y="254" font-family="'Space Grotesk', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="44" letter-spacing="-1.3" font-weight="700" fill="#0F172A">SERAC</text>
+<text x="1104" y="430" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="400">3 · drop shadow</text>
+<rect x="64" y="480" width="480" height="360" fill="#FBFAF6" stroke="#0F172A" stroke-width="1"/>
+<rect x="64" y="480" width="72" height="10" fill="#FFD100"/>
+<polygon points="130,660 178,660 178,600" fill="#0F172A"/><line x1="178" y1="600" x2="130" y2="660" stroke="#FFD100" stroke-width="3"/>
+<text x="209" y="644" font-family="'Space Grotesk', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="38" letter-spacing="-1.1" font-weight="700" fill="#0F172A">SERAC</text><text x="394" y="644" font-family="'Space Grotesk', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="38" fill="#6E6A60">Warm</text>
+<text x="80" y="822" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="400">4 · next to the word “warm”</text>
+<rect x="576" y="480" width="480" height="360" fill="#FBFAF6" stroke="#0F172A" stroke-width="1"/>
+<rect x="576" y="480" width="72" height="10" fill="#FFD100"/>
+<polygon points="649,604 671,604 671,576" fill="#0F172A"/><line x1="671" y1="576" x2="649" y2="604" stroke="#FFD100" stroke-width="3"/>
+<text x="676" y="598" font-family="'Space Grotesk', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#0F172A">EXPEDITION.</text>
+<polygon points="649,654 671,654 671,626" fill="#0F172A"/><line x1="671" y1="626" x2="649" y2="654" stroke="#FFD100" stroke-width="3"/>
+<text x="676" y="648" font-family="'Space Grotesk', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#0F172A">MEASURED</text>
+<text x="646" y="700" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">BULLET USE — PROHIBITED</text>
+<text x="592" y="822" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="400">5 · used as a bullet point</text>
+<rect x="1088" y="480" width="480" height="360" fill="#FBFAF6" stroke="#0F172A" stroke-width="1"/>
+<rect x="1088" y="480" width="72" height="10" fill="#FFD100"/>
+<polygon points="1271,654 1325,654 1325,586" fill="#FFD100"/><line x1="1325" y1="586" x2="1271" y2="654" stroke="#FFD100" stroke-width="3"/>
+<text x="1336" y="646" font-family="'Space Grotesk', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="44" letter-spacing="-1.3" font-weight="700" fill="#FFD100">SERAC</text>
+<text x="1104" y="822" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#0F172A" text-anchor="start" font-weight="400">6 · re-coloured accent</text>
+</svg>
